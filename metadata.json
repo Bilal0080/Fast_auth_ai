@@ -1,0 +1,5 @@
+{
+  "name": "FastAuth AI",
+  "description": "A modern, high-performance authentication interface featuring AI-powered user profiling powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
